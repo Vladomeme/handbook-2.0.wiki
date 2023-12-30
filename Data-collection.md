@@ -1,10 +1,13 @@
 **Thank you for contributing to Handbook 2.0!**  
 Below you can read about generating entries for different handbook categories.
 
+If you with to contribute, make sure you extracted the attached zip file into your `config` folder.  
+When time comes **I'll ask you to send the files back** with all the new added data.
+
 **!! After adding entries to any category, hit F3+T to reload the handbook.**
 
 ## NPC (and Traders)
-Entries for all nearby NPCs will be automatically added to handbook if you have Scanner enabled in the config.  
+Entries for all nearby NPCs will be automatically added to handbook **if you have Scanner enabled in the config**.  
 Only villager NPCs are added by Scanner. For other mobs you can use `/handbook add NPC <NPC UUID>`
 
 Trade entries are added to the corresponding NPCs when you open their trading menus.
