@@ -19,8 +19,7 @@ Location name could be encased with quotes if it consists of several words: `/ha
 
 Location could be any place you might want to share with other people: Fred Cave Entrance, Boat to Plots, etc etc..
 
-Location is created using coordinates you're currently on, so try to stand at the entrance of your location, or somewhere player would go  
-near to trigger automatic waypoint deletion.
+Location is created using coordinates you're currently on, so try to stand at the entrance of your location, or somewhere player would go near to trigger automatic waypoint deletion.
 
 ## Other
 You can add custom categories to the handbook folder, using one of several category types:  
