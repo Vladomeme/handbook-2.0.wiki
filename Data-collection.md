@@ -11,17 +11,18 @@ Trade entries are added to the corresponding NPCs when you open their trading me
 
 ## Locations
 Locations - non-POI areas of varying importance.
-Locations are added using `/handbook add location <location name>`
+Locations are added using `/handbook add location <location name>`  
 Location name could be encased with quotes if it consists of several words: `/handbook add location "Infusion Station (R2)"`
 
 Location could be any place you might want to share with other people: Fred Cave Entrance, Boat to Plots, etc etc..
 
-Location is created using coordinates you're currently on, so try to stand at the entrance of your location, or somewhere player would go near to trigger automatic waypoint deletion.
+Location is created using coordinates you're currently on, so try to stand at the entrance of your location, or somewhere player would go  
+near to trigger automatic waypoint deletion.
 
 ## Other
 You can add custom categories to the handbook folder, using one of several category types:  
 1. Normal  
-Has fields `title, text, image`. Example from zip file on discord: `enchantments.json`.
+Has fields `title, text, image`. Example from zip file on discord: `enchantments.json`.  
 Title - title of the entry.  
 Text - text to display on entry's page.  
 Image - image to display on entry's page.  
