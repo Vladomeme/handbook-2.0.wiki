@@ -9,7 +9,7 @@ Handbook contains categories of entries, loaded from JSON files located in your 
 * **Image**  
    Name of an image to display from `/handbook/textures`. Will be scaled automatically to fit on the screen. Shouldn't be included/should be empty if the entry doesn't have an image.   
 
-### Available types:
+### Available types
 1. **Normal**  
    Only has base entry properties. Included example: `enchantments.json`.
 2. **Positioned**  
