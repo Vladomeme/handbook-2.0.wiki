@@ -8,6 +8,7 @@ All the functions described in this sub-category require the editor mode to be e
 ### Category & entry editing  
 Categories and entries can be added in-game using buttons at the bottom of the element lists.  
 To edit a category/entry shift-click on it's name in the element list.  
+List of editable fields depends on the [entry type](https://github.com/Vladomeme/handbook-2.0/wiki/Entry-types).
   
 ![изображение](https://github.com/user-attachments/assets/f6442efb-6e97-41e1-ac4f-f6ffe4452bde)
 
@@ -61,7 +62,7 @@ On save a message `Saved handbook category <name>` will be put in log.
 For trade files - `Saved trades file <id>.txt`.  
 
 ****
-#### Advancement dumping  
+### Advancement dumping  
 Advancement dumping is used for saving available advancement data to a Json file. Output might not be a valid file.  
 Performed via `/handbook dump_advancements <root>`, where `root` is the name of the first advancement on a page.  
 Only saves the data for visible advancements.
